@@ -1,27 +1,30 @@
-<!-- زر كتب الشهادة السودانية -->
-<div dir="rtl" style="font-family:Arial,sans-serif;text-align:center;margin:20px auto;max-width:600px;padding:0 15px">
-  <button onclick="document.getElementById('sudanBooks').style.display=document.getElementById('sudanBooks').style.display=='block'?'none':'block'"
-    style="width:100%;background:#0b7a3e;color:#fff;border:none;padding:16px;font-size:19px;font-weight:bold;border-radius:14px;cursor:pointer">
-    📚 تحميل كتب الشهادة السودانية PDF
-  </button>
+# 📚 مكتبة كتب الشهادة السودانية | Sudanese Certificate Books
 
-  <div id="sudanBooks" style="display:none;margin-top:12px;text-align:right">
-    <div style="background:#f4f6f8;border-radius:12px;padding:14px;margin-bottom:10px">
-      <b>📖 الأدب والمطالعة - ثالث ثانوي</b><br><br>
-      <a href="https://ebtikarschool.com/wp-content/uploads/2024/06/الثانوي-ثالث-الأدب-والمطالعة-السودان-1.pdf" target="_blank" download
-         style="background:#d21034;color:#fff;padding:10px 22px;border-radius:10px;text-decoration:none;font-weight:bold">⬇️ تحميل PDF</a>
-    </div>
+<div dir="rtl">
 
-    <div style="background:#f4f6f8;border-radius:12px;padding:14px;margin-bottom:10px">
-      <b>➗ الرياضيات المتخصصة - ثالث ثانوي</b><br><br>
-      <a href="https://ebtikarschool.com/wp-content/uploads/2024/06/الثانوي-ثالث-الرياضيات-المتخصصة-1-ابتكار-السودان-1.pdf" target="_blank" download
-         style="background:#d21034;color:#fff;padding:10px 22px;border-radius:10px;text-decoration:none;font-weight:bold">⬇️ تحميل PDF</a>
-    </div>
+مرحباً بك في مكتبة تحميل كتب الشهادة السودانية بصيغة PDF. اختر المادة ثم اضغط **تحميل الكتاب**.
 
-    <div style="background:#f4f6f8;border-radius:12px;padding:14px;margin-bottom:10px">
-      <b>🇬🇧 الأدب الإنجليزي - ثالث ثانوي</b><br><br>
-      <a href="https://ebtikarschool.com/wp-content/uploads/2024/06/الثانوي-ثالث-كتاب-الأدب-الانجليزي-3-السودان-ابتكار-1.pdf" target="_blank" download
-         style="background:#d21034;color:#fff;padding:10px 22px;border-radius:10px;text-decoration:none;font-weight:bold">⬇️ تحميل PDF</a>
-    </div>
-  </div>
 </div>
+
+## 📖 المواد المتاحة
+
+### 1. الأدب والمطالعة – ثالث ثانوي
+[⬇️ تحميل كتاب الأدب والمطالعة PDF](https://ebtikarschool.com/wp-content/uploads/2024/06/الثانوي-ثالث-الأدب-والمطالعة-السودان-1.pdf)
+
+### 2. الرياضيات المتخصصة – ثالث ثانوي
+[⬇️ تحميل كتاب الرياضيات المتخصصة PDF](https://ebtikarschool.com/wp-content/uploads/2024/06/الثانوي-ثالث-الرياضيات-المتخصصة-1-ابتكار-السودان-1.pdf)
+
+### 3. الأدب الإنجليزي – ثالث ثانوي
+[⬇️ تحميل كتاب الأدب الإنجليزي PDF](https://ebtikarschool.com/wp-content/uploads/2024/06/الثانوي-ثالث-كتاب-الأدب-الانجليزي-3-السودان-ابتكار-1.pdf)
+
+---
+
+## English
+
+Welcome to the Sudanese Certificate Books library. Select a subject and use its PDF download link above.
+
+## ملاحظات
+
+- روابط التحميل تفتح ملفات PDF من المصدر المستضيف.
+- إذا لم يبدأ التنزيل تلقائياً، افتح ملف PDF ثم استخدم خيار التنزيل في المتصفح.
+- هذه الصفحة ملف README على GitHub؛ لذلك استخدمنا روابط Markdown متوافقة بدلاً من أزرار HTML تفاعلية. GitHub لا يشغّل JavaScript داخل معاينة README.
